@@ -1,0 +1,13 @@
+Selamat datang di wiki Nusantara Starlore!
+
+Wiki ini dibuat untuk menyediakan informasi-informasi teknis dan meta mengenai paket Nusantara Starlore. Jika ada yang ingin ditanyakan, kamu bisa hubungi saya lewat surel yang saya taruh di [https://github.com/adhiansyah/ profil saya].
+
+== Memulai ==
+Sebagai bagian dari panduan pengguna, kamu bisa memulai dari halaman-halaman ini:
+# Pemasangan
+# Memulai Starlore
+# FAQ
+
+== Berkontribusi ==
+Ingin berkontribusi? Kamu dipersilakan untuk mengedit wiki ini jika ada yang ingin ditambahkan. Tapi kalau ingin berkontribusi dalam paket, saya sarankan Anda untuk membaca [https://github.com/adhiansyah/nusantara-starlore/wiki/ Membedah Paket] agar Anda paham cara berkontribusinya.
+
