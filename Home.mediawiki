@@ -5,7 +5,7 @@ Wiki ini dibuat untuk menyediakan informasi-informasi teknis dan meta mengenai p
 == Memulai ==
 Sebagai bagian dari panduan pengguna, kamu bisa memulai dari halaman-halaman ini:
 # [https://github.com/adhiansyah/nusantara-starlore/wiki/Pemasangan Pemasangan]
-# Memulai Starlore
+# [https://github.com/adhiansyah/nusantara-starlore/wiki/Memulai-Starlore Memulai Starlore]
 # FAQ
 
 == Berkontribusi ==
