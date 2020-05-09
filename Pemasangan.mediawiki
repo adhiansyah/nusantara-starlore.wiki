@@ -1,13 +1,18 @@
-Setalah membaca wiki ini seluruhnya, mungkin ada beberapa yang merasa pemasangan paket Nusantara Starlore ini cukup ribut, karena ini memang bukan skrip atau plug-in yang mudah sekali dipasang. 
-
-Akan tetapi, skrip biasanya dibuat untuk menampilkan fenomena-fenomena langit secara interaktif (jadi tidak cocok kalau Nusantara Starlore dibuat dalam bentuk skrip). Apalagi plug-in; Paket sederhana ini tidak memerlukan plug-in agar bisa berjalan di Stellarium, tapi untuk memasangnya (saya akui) adalah hal yang cukup ribut.
-
-Berikut ini adalah beberapa panduan untuk Linux, Windows, dan macOS:
+Jangan lupa untuk mengunduh <code>nusantara-starlore</code> dan ekstrak di tempat yang kamu inginkan. Berikut ini adalah panduan pemasangan untuk Linux, Windows, dan macOS:
 
 == Pemasangan di Linux ==
 Ada 2 cara untuk memasangnya di Linux:
-# Mengkompilasi sendiri dari sumber kodenya langsung (disarankan untuk pemrogram atau mahir di Linux)
 # Menaruh paketnya di <code>/usr/share/stellarium</code>
+# Mengkompilasi sendiri dari sumber kodenya langsung (bagi yang mahir di Linux)
+
+==== Menaruh paketnya di <code>/usr/share/stellarium</code> ====
+Jika Anda telah memasang Stellarium langsung dari <code>apt</code> atau <code>dnf</code>, maka cara untuk memasang <code>nusantara-starlore</code> adalah dengan memindahkannya ke <code>/usr/share/stellarium/skycultures</code>:
+<pre>
+cd
+sudo mv /direktori/absolut/ke/nusantara-starlore /usr/share/stellarium/skycultures
+</pre>
+
+Selesai!
 
 ==== Mengkompilasi sendiri dari sumber kodenya langsung ====
 Unduh sumber kode Stellarium di [https://github.com/Stellarium/stellarium/releases sini]. Kemudian ekstrak paket arsipnya (tinggal klik aja arsipnya, kemudian klik "Extract") ke direktori yang kamu inginkan. 
@@ -85,21 +90,16 @@ Pindahlah ke <code>/opt/stellarium</code>. Nanti isinya seperti ini (dilihat lew
 bin share
 </pre>
 
-Perhatikan. Lihat direktori yang bernama <code>share</code>? Pindahlah kesana, kemudian pindah ke <code>stellarium</code> dan Anda akan melihat direktori bernama <code>skycultures</code>. Pindah direktori ke sana dan pindahkan nusantara-starlore ke direktori tersebut dengan:
+Perhatikan. Lihat direktori yang bernama <code>share</code> Pindah direktori ke sana:
 <pre>
+cd share/stellarium/skycultures
 sudo mv /direktori/absolut/ke/nusantara-starlore .
 </pre>
 
-(Jangan lupa unduh paket nusantara-starlore. Baru kemudian Anda bisa menikmati dengan menjalankannya di <code>/opt/stellarium/bin/stellarium</code>)
-
-==== Menaruh paketnya di <code>/usr/share/stellarium</code> ====
-Jika Anda telah memasang Stellarium langsung dari <code>apt</code> atau <code>dnf</code>, maka cara untuk memasang nusantara-starlore adalah dengan memindahkannya ke <code>/usr/share/stellarium/skycultures</code>:
-<pre>
-cd
-sudo mv /direktori/absolut/ke/nusantara-starlore /usr/share/stellarium/skycultures
-</pre>
-
-Selesai!
-
 == Pemasangan di Windows ==
-Karena saya berada di Linux, saya perlu waktu untuk membedah mekanisme pemasangannya di Windows, dan saya sendiri sudah jarang balik ke Windows. Mau saya lakukan di komputer keluarga takut menggangu. Jadi saya melakukan eksperimen di ReactOS (sistem operasi klon dari Windows yang kompatibel dengan EXE).
+Setelah untuk beberapa waktu saya membedah isi Stellarium untuk Windows, akhirnya saya temukan caranya memasang nusantara-starlore. Jadi pertama-tama, buka folder <code>C:\Programs Files\Stellarium</code>. Kemudian cari folder yang bernama <code>skycultures</code> dan taruhlah paket <code>nusantara-starlore</code> disana
+
+== Pemasangan di macOS ==
+Sejauh ini saya belum mengerti seperti apa struktur data resouces Stellarium di macOS, tetapi merujuk pada [https://sourceforge.net/p/stellarium/discussion/278769/thread/13c87c7a/ diskusi di SourceForge ini], data-data Stellarium disimpan di <code>/Applications/Stellarium.app/Contents/Resources/skycultures</code>. Cobalah untuk memindahkan paket <code>nusantara-starlore</code> ke direktori tersebut. 
+
+Semoga sukses!
