@@ -1,4 +1,6 @@
-Jangan lupa untuk mengunduh <code>nusantara-starlore</code> dan ekstrak di tempat yang kamu inginkan. Berikut ini adalah panduan pemasangan untuk Linux, Windows, dan macOS:
+Unduh paket Nusantara Starlore di [https://github.com/adhiansyah/nusantara-starlore/releases/ rilis]
+
+Berikut ini adalah panduan pemasangan untuk Linux, Windows, dan macOS:
 
 == Pemasangan di Linux ==
 Ada 2 cara untuk memasangnya di Linux:
