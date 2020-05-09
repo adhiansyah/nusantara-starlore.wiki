@@ -99,7 +99,11 @@ sudo mv /direktori/absolut/ke/nusantara-starlore .
 </pre>
 
 == Pemasangan di Windows ==
-Setelah untuk beberapa waktu saya membedah isi Stellarium untuk Windows, akhirnya saya temukan caranya memasang nusantara-starlore. Jadi pertama-tama, buka folder <code>C:\Programs Files\Stellarium</code>. Kemudian cari folder yang bernama <code>skycultures</code> dan taruhlah paket <code>nusantara-starlore</code> disana
+Setelah untuk beberapa waktu saya membedah isi Stellarium untuk Windows, akhirnya saya temukan caranya memasang nusantara-starlore. 
+# Pertama-tama, buka folder <code>C:\Programs Files\Stellarium</code>. 
+# Kemudian cari folder yang bernama <code>skycultures</code>
+# Taruhlah paket <code>nusantara-starlore</code> disana
+# Selesai! Tinggal jalankan Stellarium-nya
 
 == Pemasangan di macOS ==
 Sejauh ini saya belum mengerti seperti apa struktur data resouces Stellarium di macOS, tetapi merujuk pada [https://sourceforge.net/p/stellarium/discussion/278769/thread/13c87c7a/ diskusi di SourceForge ini], data-data Stellarium disimpan di <code>/Applications/Stellarium.app/Contents/Resources/skycultures</code>. Cobalah untuk memindahkan paket <code>nusantara-starlore</code> ke direktori tersebut. 
