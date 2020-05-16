@@ -8,6 +8,3 @@ Sebagai bagian dari panduan pengguna, kamu bisa memulai dari halaman-halaman ini
 # [https://github.com/adhiansyah/nusantara-starlore/wiki/Memulai-Starlore Memulai Starlore]
 # FAQ
 
-== Berkontribusi ==
-Ingin berkontribusi? Kamu dipersilakan untuk mengedit wiki ini jika ada yang ingin ditambahkan. Tapi kalau ingin berkontribusi dalam paket, saya sarankan Anda untuk membaca [https://github.com/adhiansyah/nusantara-starlore/wiki/ Membedah Paket] agar Anda paham cara berkontribusinya.
-
