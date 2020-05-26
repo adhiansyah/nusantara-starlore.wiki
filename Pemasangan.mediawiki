@@ -3,11 +3,6 @@ Unduh paket Nusantara Starlore di [https://github.com/adhiansyah/nusantara-starl
 Berikut ini adalah panduan pemasangan untuk Linux, Windows, dan macOS:
 
 == Pemasangan di Linux ==
-Ada 2 cara untuk memasangnya di Linux:
-# Menaruh paketnya di <code>/usr/share/stellarium</code>
-# Mengkompilasi sendiri dari sumber kodenya langsung (bagi yang mahir di Linux)
-
-==== Menaruh paketnya di <code>/usr/share/stellarium</code> ====
 Jika Anda telah memasang Stellarium langsung dari <code>apt</code> atau <code>dnf</code>, maka cara untuk memasang <code>nusantara-starlore</code> adalah dengan memindahkannya ke <code>/usr/share/stellarium/skycultures</code>:
 <pre>
 cd
@@ -15,90 +10,6 @@ sudo mv /direktori/absolut/ke/nusantara-starlore /usr/share/stellarium/skycultur
 </pre>
 
 Selesai!
-
-==== Mengkompilasi sendiri dari sumber kodenya langsung ====
-Unduh sumber kode Stellarium di [https://github.com/Stellarium/stellarium/releases sini]. Kemudian ekstrak paket arsipnya ke direktori yang kamu inginkan, entah mau pakai Archive Manager atau pakai perintah <code>tar, unzip</code>.
-
-Buka Terminal, lalu set lingkungan variabel <code>$STELROOT</code>:
-
-<pre>
-cd
-nano .bashrc
-
-# Kemudian tinggal salin potongan kode ini ke .bashrc. 
-# Path direktorinya hanya sebagai contoh
-
-export STELROOT=/home/USER/stellarium-x.x.x
-</pre>
-
-Pindah direktori ke sumber kodenya, lalu buat direktori build untuk Linux:
-<pre>
-mkdir -p builds/linux
-</pre>
-
-Langkah selanjutnya, lakukan build dengan:
-<pre>
-cmake -DCMAKE_INSTALL_PREFIX=/opt/stellarium /home/USER/stellarium-x.x.x
-
-# Arti tiap potongan perintah:
-
-# cmake
-# Program sistem build yang umum di Linux, jika belum terpasang maka silahkan unduh dulu dengan
-# sudo apt get cmake (Debian/Ubuntu/Linux Mint)
-# sudo dnf install cmake (RHEL/Fedora)
-
-# -DCMAKE_INSTALL_PREFIX=/opt/stellarium
-# Argumen yang menunjukkan bahwa nantinya Stellarium akan dipasang di direktor /opt/stellarium.
-# Direktori /opt adalah direktori alternatif tempat memasang aplikasi. 
-# Kurang lebih seperti "Program Files" di Windows.
-
-# /home/USER/stellarium-x.x.x
-# Direktori sumber kode stellarium
-</pre>
-
-Tunggulah sampai semuanya selesai dikompilasi. Jika menemukan error seperti ini:
-<pre>
-CMake Warning at CMakeLists.txt:14 (FIND_PACKAGE):
-  By not providing "FindQt5Widgets.cmake" in CMAKE_MODULE_PATH this project
-  has asked CMake to find a package configuration file provided by
-  "Qt5Widgets", but CMake did not find one.
-
-  Could not find a package configuration file provided by "Qt5Widgets" with
-  any of the following names:
-
-    Qt5WidgetsConfig.cmake
-    qt5widgets-config.cmake
-
-  Add the installation prefix of "Qt5Widgets" to CMAKE_PREFIX_PATH or set
-  "Qt5Widgets_DIR" to a directory containing one of the above files.  If
-  "Qt5Widgets" provides a separate development package or SDK, be sure it has
-  been installed.
-</pre>
-
-Pasang dulu paket Qt 5 Development Tools, bisa dilakukan dengan:
-* Debian/Ubuntu/Linux Mint
-<pre>
-sudo apt install qtdeclarative5-dev g++
-</pre>
-* RHEL/Fedora
-<pre>
-sudo dnf install qt5 qt5-devel g++
-</pre>
-
-Setelah semuanya selesai, tinggal eksekusi <code>make</code> dan tunggu beberapa menit. Kemudian kalau sudah selesai semuanya, jalankan perintah <code>sudo make install</code> (dibutuhkan perizinan root).
-
-Pindahlah ke <code>/opt/stellarium</code>. Nanti isinya seperti ini (dilihat lewat <code>ls</code>):
-<pre>
-bin share
-</pre>
-
-Pindah direktori ke <code>share/stellarium/skycultures</code> untuk memindahkan Nusantara Starlore
-<pre>
-cd share/stellarium/skycultures
-sudo mv /direktori/absolut/ke/nusantara-starlore .
-</pre>
-
-Sudah siap! Sekarang tinggal jalankan Stellarium di <code>/opt/stellarium/bin/stellarium</code>
 
 == Pemasangan di Windows ==
 Setelah untuk beberapa waktu saya membedah isi Stellarium untuk Windows, akhirnya saya temukan caranya memasang nusantara-starlore. 
